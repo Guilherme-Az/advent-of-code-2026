@@ -18,7 +18,3 @@ Python solutions for Day 1, reading integers from `input.txt` and computing the 
 ## Notes & Takeaways
 
 - Streaming line-by-line runs in $O(N)$ over the input lines without re-sorting all numbers on every iteration.
-- Future edge-case hardening: skipping blank lines before `int(...)` and handling inputs with fewer than 3 distinct numbers safely.
-```[cite: 5, 6]
-
-<FollowUp label="Queres que atualize também o README.md principal com o link para o Dia 1?" query="Atualiza o README.md principal do repositório em inglês para marcar o Dia 1 concluído e apontar para day-01/README.md."/>
