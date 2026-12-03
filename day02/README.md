@@ -10,10 +10,22 @@ Waypoints repeat in the cycle `r` (1) -> `o` (2) -> `y` (3) -> `g` (4) -> `b` (5
 * Otherwise: `6 - color_values[origin] + color_values[destination]`
 
 ### Part 1
+
 Follows each instruction in the program sequentially from `origin = "r"`, accumulating the forward distance traveled at each step.
 
+**Complexity Analysis:**
+* Time Complexity: `O(N)` — processes each instruction exactly once.
+* Auxiliary Space Complexity: `O(1)` — uses a fixed-size color mapping and a constant number of variables.
+
 ### Part 2
+
 Rearranges the available instructions dynamically so that, at each step, the robot picks the remaining color that yields the greatest forward distance from `origin`, consumes one instance of that color (`colors_left`), and updates `origin = destination`.
+
+**Complexity Analysis:**
+* Time Complexity: `O(N)` — counts the available colors in `O(N)`, then processes all `N` instructions. Each iteration examines at most six colors, so each selection takes `O(1)`.
+* Auxiliary Space Complexity: `O(1)` — stores frequencies and distances for at most six distinct colors.
+
+Here, `N` represents the number of instructions. Space complexity excludes the input string itself, which requires `O(N)` memory.
 
 ## Folder Structure
 
