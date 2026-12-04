@@ -1,7 +1,7 @@
 matrix = []
 with open("input.txt", "r", encoding = "utf-8") as file:
-    for row in file:
-        chars = list(row.strip())
+    for line in file:
+        chars = list(line.strip())
         if chars:
             matrix.append(chars)
 
