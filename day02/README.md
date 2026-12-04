@@ -1,4 +1,4 @@
-# Day 2 — Waypoint Robot
+# Day 2 - Waypoint Robot
 
 Python solution for **Day 2** of **Advent of Code 2026**, where a robot travels along a repeating cycle of six colored waypoints (`r`, `o`, `y`, `g`, `b`, `v`) starting at `r`.
 

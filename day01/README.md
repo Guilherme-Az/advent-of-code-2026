@@ -1,4 +1,4 @@
-# Day 1
+# Day 1 - Dusty Shed
 
 Python solutions for Day 1 that read integers from `input.txt` and compute the product of three target numbers based on their frequency.
 
