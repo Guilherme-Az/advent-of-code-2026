@@ -26,6 +26,7 @@ with open("input.txt", "r", encoding = "utf-8") as file:
 
                 elif pattern_colors[index % min_size_pattern] != line[index]:
                         finished = False
+                        break
 
             if finished:
                 break
