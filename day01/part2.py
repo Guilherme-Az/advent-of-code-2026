@@ -2,8 +2,8 @@ counter = {} # key = number, value = number of times it appears
 numbers_by_frequency = {} # key = number of times it appears, value = list of the numbers that appear that number of times 
 
 with open("input.txt", "r", encoding = "utf-8") as input_file:
-    for linha in input_file:
-        current_number = int(linha.strip())
+    for line in input_file:
+        current_number = int(line.strip())
 
         if current_number not in counter:
             counter[current_number] = 1
