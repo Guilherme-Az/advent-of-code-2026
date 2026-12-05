@@ -1,16 +1,23 @@
 JAVAC = javac
 SRC   = $(wildcard *.java)
-CLS   = $(SRC:.java=.class)
 
-all: $(CLS)
+all: .built
 
-%.class: $(SRC)
+.built: $(SRC)
 	$(JAVAC) $(SRC)
+	@touch .built
 
 run: all
+	@echo "Part1: $$(java Part1)"
+	@echo "Part2: $$(java Part2)"
+
+run1: all
 	@java Part1
 
-clean:
-	rm -f *.class
+run2: all
+	@java Part2
 
-.PHONY: all run clean
+clean:
+	rm -f *.class .built
+
+.PHONY: all run run1 run2 clean
