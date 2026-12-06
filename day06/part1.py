@@ -40,7 +40,7 @@ def find_middle(filename):
     connections = parse(filename)
     square_side = math.isqrt(len(connections))
     corner = find_corner(connections)
-
+    
     first_node = connections[corner][0]
     second_node = connections[corner][1]
     cut(connections, corner, first_node)
