@@ -1,4 +1,4 @@
-# Day 4
+# Day 4: Perilous Pier
 
 Python solutions for Day 4 of Advent of Code 2025.
 
