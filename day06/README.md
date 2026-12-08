@@ -8,7 +8,6 @@ Solutions for **Day 6** of **Advent of Code 2026**. The input is modeled as a sq
 |---|---|
 | `part1.py` | Finds the center node of the grid by walking the boundary and interior via common neighbors, cutting edges as they are used. |
 | `part2.py` | Reconstructs relative 2D coordinates, aligns them to the target frame using anchor nodes `1`, `2` and `3` (trying all 8 $D_4$ transformations plus a translation), and prints the coordinates of node `2026`. |
-| `input.txt` | Puzzle input: the graph's edge list. |
 
 ## How It Works
 
