@@ -8,14 +8,13 @@ Solutions for the **Day 8** puzzle of **Advent of Code**. The password is read f
 |---|---|
 | `part1.py` | Builds the extended string step by step until it contains the password, then slices it out. |
 | `part2.py` | Adds the `100000000000000` offset to the start, then maps each password index back to its source position (via `isqrt`) until it lands inside the seed. |
-| `input.txt` | Puzzle input: seed, password start and password length. |
 
 ## Input Format
 
 ```
-Seed: abcde
-Password start: 60
-Password length: 8
+Seed: String
+Password start: int
+Password length: int
 ```
 
 ## How It Works
