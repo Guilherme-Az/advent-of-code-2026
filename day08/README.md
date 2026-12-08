@@ -37,4 +37,4 @@ Setting `PASSWORD_START_OFFSET = 0` in `part2.py` should reproduce the Part 1 re
 
 ## Complexity
 
-Part 1 grows quadratically with the number of steps (step $N$ adds $N$ letters), so it is only practical for positions up to about $10^5$. Part 2 is $O(\text{password\_length} \cdot \log\log(\text{start}))$ in practice, since each letter needs only a handful of index mappings.
+Part 1 grows quadratically with the number of steps (step $N$ adds $N$ letters), so it is only practical for positions up to about $10^5$. Part 2 is $O(L \cdot \log\log S)$ in practice, where $L$ is the password length and $S$ is the password start, since each letter needs only a handful of index mappings.
