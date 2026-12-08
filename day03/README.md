@@ -6,7 +6,6 @@ Python solutions for **Advent of Code 2026 — Day 3: Foggy Forest**, which invo
 
 - `part1.py` — Counts grid-aligned squares.
 - `part2.py` — Counts squares at any rotation angle.
-- `input.txt` — Puzzle input grid containing trees (`#`) and empty ground (`.`).
 
 ## Approach & Algorithm
 
