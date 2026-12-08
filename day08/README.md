@@ -33,15 +33,6 @@ Password length: 8
 3. With $k = idx - S_{N-1}$, the letter is a copy of position $2N - 2 - k$ (`getLastIndex`), since step $N$ copies positions $N-1 \dots 2N-2$ in reverse order.
 4. Repeats until the index falls inside the seed, then reads the letter from it. The index shrinks fast ($\sim 10^{14} \to 10^7 \to 10^4 \to \dots$), so each letter needs only a few iterations.
 
-## Example
-
-Seed `abcde`, start `60`, length `8`:
-
-| Part | Result |
-|---|---|
-| 1 | `dceacbed` |
-| 2 | `edebcaac` |
-
 Setting `PASSWORD_START_OFFSET = 0` in `part2.py` should reproduce the Part 1 result (`dceacbed`).
 
 ## Complexity
