@@ -1,4 +1,4 @@
-# Pass Password Word
+# Day 8: Word Pass
 
 Solutions for the **Day 8** puzzle of **Advent of Code**. The password is read from a string built by repeatedly extending a seed; Part 1 simulates the extension directly, while Part 2 never builds the string and instead maps each requested position back to the seed through its triangular-number step structure.
 
