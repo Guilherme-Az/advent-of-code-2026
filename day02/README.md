@@ -31,4 +31,3 @@ Here, `N` represents the number of instructions. Space complexity excludes the i
 
 * `part1.py` — reads the program string and sums the distance of each instruction in order.
 * `part2.py` — tracks remaining counts per color (`colors_left`), greedily selects the furthest color each step, and removes exhausted colors with `.pop(...)`.
-* `input.txt` — sample and puzzle inputs.
