@@ -18,7 +18,6 @@ Java solution for the fancy microwave puzzle. The screen starts at `0`, and the 
 
 ```
 day05/
-├── input.txt            # puzzle input
 ├── Makefile
 ├── Operation.java       # a single button and its getResult(value) logic
 ├── ReadOperations.java  # parses the input into a list of Operation
